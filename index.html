@@ -8,27 +8,27 @@
   <title>Petr Škaloud (ByPS128) · Software developer</title>
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: light dark;
       font-family: "Inter", system-ui, sans-serif;
-      color: #242c2a;
-      background: #f8f6ef;
+      color: light-dark(#242c2a, #e8ede8);
+      background: light-dark(#f8f6ef, #191e1c);
     }
     * { box-sizing: border-box; }
     body { margin: 0; }
     main { max-width: 52rem; margin: auto; padding: clamp(2rem, 8vw, 6rem) clamp(1.25rem, 5vw, 3rem); }
-    header { border-block-start: 4px solid #215849; padding-block-start: 1.25rem; }
+    header { border-block-start: 4px solid light-dark(#215849, #88cfb4); padding-block-start: 1.25rem; }
     h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 1.1; }
     h1 { font-size: clamp(3rem, 9vw, 5.5rem); letter-spacing: -.045em; margin: 1.25rem 0; }
     h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0; }
     p { max-width: 54ch; line-height: 1.65; }
     .bio { font-size: clamp(1.1rem, 2.2vw, 1.35rem); }
-    a { color: #165743; text-underline-offset: .22em; text-decoration-thickness: .075em; }
-    a:hover { color: #84391f; }
+    a { color: light-dark(#165743, #9ddfc4); text-underline-offset: .22em; text-decoration-thickness: .075em; }
+    a:hover { color: light-dark(#84391f, #ffc3a6); }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .handle { font: 1rem/1.5 "IBM Plex Mono", ui-monospace, monospace; }
-    section { border-block-start: 1px solid #bdc5bb; margin-block-start: 3rem; padding-block-start: 2rem; }
+    section { border-block-start: 1px solid light-dark(#bdc5bb, #46564d); margin-block-start: 3rem; padding-block-start: 2rem; }
     .preview { float: right; width: min(39%, 17rem); margin: 0 0 1rem 1.5rem; }
-    .preview img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #171b20; border-radius: .35rem; }
+    .preview img { display: block; width: 100%; height: auto; object-fit: contain; background: #171b20; border-radius: .35rem; }
     section { display: flow-root; }
     @media (max-width: 38rem) {
       section { display: flex; flex-direction: column; }
