@@ -22,6 +22,8 @@
     h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0; }
     p { max-width: 54ch; line-height: 1.65; }
     .bio { font-size: clamp(1.1rem, 2.2vw, 1.35rem); }
+    .blog-link { display: inline-flex; align-items: center; gap: 1rem; margin-top: .5rem; }
+    .blog-link img { display: block; width: clamp(6rem, 20vw, 10rem); height: auto; border-radius: .35rem; }
     a { color: light-dark(#165743, #9ddfc4); text-underline-offset: .22em; text-decoration-thickness: .075em; }
     a:hover { color: light-dark(#84391f, #ffc3a6); }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
@@ -42,7 +44,11 @@
       <a class="handle" rel="me" href="https://github.com/ByPS128">ByPS128 on GitHub</a>
       <h1>Petr Škaloud</h1>
       <p class="bio">I’ve been developing software professionally since 1998. I work in C# and .NET, designing backend services and helping different systems talk to each other.</p>
-      <p><a rel="me" href="https://www.linkedin.com/in/skaloudpetr/">My work experience on LinkedIn</a> · <a href="https://revo.byps.cz/" hreflang="cs">My RC modelling blog (in Czech)</a></p>
+      <p><a rel="me" href="https://www.linkedin.com/in/skaloudpetr/">My work experience on LinkedIn</a></p>
+      <a class="blog-link" href="https://revo.byps.cz/" hreflang="cs">
+        <img src="/assets/previews/revo.webp" alt="" width="768" height="512">
+        <span>My RC modeling blog (in Czech)</span>
+      </a>
     </header>
     <section aria-labelledby="kennedy">
       <a class="preview" href="/kennedy-approach-radio-player/" aria-label="Open Kennedy Approach Radio Player"><img src="/assets/previews/kennedy.webp" alt="" loading="lazy" width="768" height="432"></a>
