@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browser projects by Petr Škaloud (ByPS128), including the Kennedy Approach radio player, a visual Atari CPU simulator and three flocking simulations.">
+  <meta name="description" content="Browser projects by Petr Škaloud (ByPS128), including the Kennedy Approach radio player, Atari XL Tetris, a visual Atari CPU simulator and three flocking simulations.">
   <link rel="canonical" href="https://byps128.github.io/">
   <title>Petr Škaloud (ByPS128) · Software developer</title>
   <style>
@@ -27,6 +27,13 @@
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .handle { font: 1rem/1.5 "IBM Plex Mono", ui-monospace, monospace; }
     section { border-block-start: 1px solid #bdc5bb; margin-block-start: 3rem; padding-block-start: 2rem; }
+    .preview { float: right; width: min(39%, 17rem); margin: 0 0 1rem 1.5rem; }
+    .preview img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #171b20; border-radius: .35rem; }
+    section { display: flow-root; }
+    @media (max-width: 38rem) {
+      section { display: flex; flex-direction: column; }
+      .preview { order: 1; width: 100%; margin: 0; }
+    }
   </style>
 </head>
 <body>
@@ -38,24 +45,34 @@
       <p><a rel="me" href="https://www.linkedin.com/in/skaloudpetr/">My work experience on LinkedIn</a> · <a href="https://revo.byps.cz/" hreflang="cs">My RC modelling blog (in Czech)</a></p>
     </header>
     <section aria-labelledby="kennedy">
+      <a class="preview" href="/kennedy-approach-radio-player/" aria-label="Open Kennedy Approach Radio Player"><img src="/assets/previews/kennedy.webp" alt="" loading="lazy" width="768" height="432"></a>
       <h2 id="kennedy"><a href="/kennedy-approach-radio-player/">Kennedy Approach Radio Player</a></h2>
       <p>I still remember hearing the pilot’s “Roger” through the static on my Atari. This player brings back the tower and pilot voices from MicroProse’s 1985 game. You can listen to the greeting right in your browser.</p>
     </section>
+    <section aria-labelledby="tetris">
+      <a class="preview" href="/atari-xl-tetris/" aria-label="Open Atari XL Tetris"><img src="/assets/previews/tetris.webp" alt="" loading="lazy" width="768" height="432"></a>
+      <h2 id="tetris"><a href="/atari-xl-tetris/">Atari XL Tetris</a></h2>
+      <p>Play Tetris on an emulated Atari 800XL, with the original 6502 assembly code driving the falling pieces and POKEY sound. You can also download the game for your Atari.</p>
+    </section>
     <section aria-labelledby="sally">
+      <a class="preview" href="/CPU-MOS-6502C-Sally-Visual-Simulator/" aria-label="Open 6502C “Sally” Visual Simulator"><img src="/assets/previews/sally.webp" alt="" loading="lazy" width="768" height="432"></a>
       <h2 id="sally"><a href="/CPU-MOS-6502C-Sally-Visual-Simulator/">6502C “Sally” Visual Simulator</a></h2>
       <p>Step through an Atari program and watch data move between the registers, memory and the bus.</p>
     </section>
-    <section aria-labelledby="predatorprayboids">
-      <h2 id="predatorprayboids"><a href="/PredatorPrayBoids/">Predator / Prey Boids</a></h2>
-      <p>Watch a flock change direction as predators give chase.</p>
-    </section>
     <section aria-labelledby="quoteboids">
+      <a class="preview" href="/QuoteBoids/" aria-label="Open QuoteBoids"><img src="/assets/previews/quote.webp" alt="" loading="lazy" width="768" height="432"></a>
       <h2 id="quoteboids"><a href="/QuoteBoids/">QuoteBoids</a></h2>
       <p>Watch little birds carry letters into place to reveal a quote.</p>
     </section>
     <section aria-labelledby="paintingboids">
+      <a class="preview" href="/PaintingBoids/" aria-label="Open Painting Boids"><img src="/assets/previews/painting.webp" alt="" loading="lazy" width="768" height="432"></a>
       <h2 id="paintingboids"><a href="/PaintingBoids/">Painting Boids</a></h2>
       <p>Watch a flock of lights trace a heart, a flower or a spiral, then scatter and form another shape.</p>
+    </section>
+    <section aria-labelledby="predatorprayboids">
+      <a class="preview" href="/PredatorPrayBoids/" aria-label="Open Predator / Prey Boids"><img src="/assets/previews/predator.webp" alt="" loading="lazy" width="768" height="432"></a>
+      <h2 id="predatorprayboids"><a href="/PredatorPrayBoids/">Predator / Prey Boids</a></h2>
+      <p>Watch a flock change direction as predators give chase.</p>
     </section>
   </main>
 </body>
